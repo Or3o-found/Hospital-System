@@ -1,0 +1,5 @@
+com\mycompany\hospitalsystem\Main.class
+com\mycompany\hospitalsystem\PatientInformation.class
+com\mycompany\hospitalsystem\Inpatient.class
+com\mycompany\hospitalsystem\HospitalSystem.class
+com\mycompany\hospitalsystem\PatientCategory.class
